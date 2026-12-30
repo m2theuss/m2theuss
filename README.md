@@ -1,39 +1,50 @@
 # Matheus de Oliveira
 
-Software Engineer (Backend & Full Stack) | C# / .NET, Angular, AWS & Azure
+DevOps & Software Engineer | Linux, AWS, Docker, Terraform, CI/CD, C#, .NET & Go
 
 [LinkedIn](https://www.linkedin.com/in/mmota-matheus/) | [Portfolio](https://motamatheus.com.br/) | [Email](mailto:motamatheusdev@gmail.com)
 
 ## About
 
-Software engineer based in Brazil with over 2 years of professional experience building and maintaining web systems, REST APIs, service integrations, and relational databases.
+Engineer based in Brazil with over 2 years of experience bridging software development and operations across Linux and AWS environments.
 
-Most of my work focuses on C# and .NET on the backend, Angular on the frontend, and cloud infrastructure on AWS and Azure. In production, I have worked on SQL query and stored procedure optimization, concurrency control, and performance troubleshooting.
+My work focuses on infrastructure automation, containerization, CI/CD pipelines, and production reliability. Coming from a backend background in C#, .NET, and relational databases, I approach operations with an engineering mindset: automating repeatable work, eliminating bottlenecks at the root cause, and keeping systems observable, secure, and easy to deploy.
+
+- **Infrastructure & Delivery:** Linux server hardening, AWS networking and compute, Infrastructure as Code (Terraform, Ansible), Docker, and automated CI/CD workflows.
+- **Reliability & Performance:** Production incident troubleshooting, firewall traffic mitigation, SQL query and deadlock tuning, Redis caching, and runbook standardization.
+- **Tooling & Security:** Building operational tools in Go, Python, and Shell Script with least-privilege defaults and OS-level secrets management.
 
 B.S. in Information Systems (in progress) | Portuguese (Native) | English (Advanced)
 
-## Stack
+## Selected Projects
 
-| Area | Technologies |
-| :--- | :--- |
-| Backend | C#, .NET / ASP.NET Core, Entity Framework Core, Java, Spring Boot, Kafka, AWS SQS/SNS |
-| Frontend | Angular, TypeScript, RxJS, HTML5, SCSS |
-| Databases & Cache | PostgreSQL, SQL Server, Oracle PL/SQL, MySQL, SQLite, Redis |
-| Cloud & DevOps | AWS (EC2, S3, Lambda, API Gateway), Azure (App Service, Azure SQL, Blob Storage, DevOps), Docker, GitHub Actions |
-| Testing | xUnit, Moq, JUnit 5, Mockito, Vitest |
+### [aish](https://github.com/m2theuss/aish)
 
-## Projects
+Desktop SSH client written in Go (Linux and Windows) with a local Model Context Protocol (MCP) bridge for AI-assisted server troubleshooting over SSH and SFTP.
+
+Designed with a security-first architecture to prevent unsafe agent execution in remote environments:
+- **Execution guardrails:** Read-only mode, explicit approval gates for shell commands and `sudo`, and Prompt Shield protections.
+- **Process isolation:** Agent sandboxing using `bubblewrap` on Linux and Windows Job Objects.
+- **Credentials & verification:** OS-level secrets storage (Linux Secret Service and Win32 Credential Manager), TOFU host-key verification (`known_hosts`), and automated checks via `go vet` and `go test`.
+
+**Stack:** Go, Linux, SSH, SFTP, MCP, `bubblewrap`, Claude Code, Gemini CLI
 
 ### [Overload](https://github.com/m2theuss/overload-csharp)
 
-Workout and routine management platform with a REST API in ASP.NET Core 10 and an Angular 22 frontend. Users can manage their own exercise catalog and organize weekly routines with execution order, sets, and reps.
+Containerized workout and routine management REST API built with ASP.NET Core 10, PostgreSQL 18, and Redis, engineered for operational readiness and predictable deployments.
 
-The backend uses Entity Framework Core with PostgreSQL 18, JWT access tokens, BCrypt password hashing, and Redis-backed refresh tokens stored in `HttpOnly` cookies. It also includes Result Pattern error handling mapped to `ProblemDetails`, `/health` checks, integration tests with xUnit and in-memory SQLite, multi-stage Docker containers, GitHub Actions CI, and a Go load generator.
+- **Delivery & Operations:** Multi-stage Docker builds, automated GitHub Actions CI pipeline, `/health` endpoints, and a custom Go load generator for performance benchmarking.
+- **Architecture & Security:** Result Pattern error handling mapped to `ProblemDetails`, JWT access tokens, BCrypt password hashing, and Redis-backed refresh tokens in `HttpOnly` cookies.
+- **Verification:** Automated integration tests using xUnit and in-memory SQLite.
 
-Stack: .NET 10, C# 14, PostgreSQL 18, Redis, Angular 22, xUnit, Docker, GitHub Actions, Go.
+**Stack:** .NET 10, C# 14, PostgreSQL 18, Redis, Docker, GitHub Actions, Go, xUnit
 
-### [Makro Bank](https://github.com/m2theuss/makro-bank)
+## Technical Stack
 
-Banking application built in pure Java without frameworks to practice layered architecture, object-oriented design, and direct relational persistence. Supports account registration, authentication, balance queries, deposits, withdrawals, and transfers.
-
-Stack: Java 21, JDBC, SQLite, Maven.
+| Area | Technologies |
+| :--- | :--- |
+| Cloud & Networking | AWS (VPC, EC2, ALB, S3, IAM, RDS, Lambda, SQS, SNS), Linux, Nginx, DNS, TLS, Firewall |
+| Containers & CI/CD | Docker, Docker Compose, Kubernetes, Helm, GitHub Actions, Azure DevOps, Jenkins, Git |
+| IaC, Automation & Monitoring | Terraform, Ansible, Shell Script, Python, Go, Prometheus, Grafana |
+| Backend & Data | C#, .NET, ASP.NET Core, Dapper, Entity Framework Core, REST APIs, PostgreSQL, SQL Server, Oracle, MySQL, Redis, Kafka |
+| Testing | xUnit, Moq, `go test`, `go vet` |
